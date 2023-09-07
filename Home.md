@@ -20,4 +20,4 @@ Gerência (Project Manager):
 
 
 Professor responsável:
-Diogo Silveira Mendonça
+* Diogo Silveira Mendonça
