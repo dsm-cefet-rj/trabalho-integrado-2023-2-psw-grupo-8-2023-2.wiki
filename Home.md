@@ -10,10 +10,10 @@ Para mais informações sobre o projeto, a wiki consta com diversos tópicos e a
 
 
 ## Gerência (Project Manager):
-Clara Ribeiro Barreto
-João Pedro Diz da Silva
-Jorge Luiz Ferreira Alves
-Matheus Amaral Marques Amendoeira
+* Clara Ribeiro Barreto
+* João Pedro Diz da Silva
+* Jorge Luiz Ferreira Alves
+* Matheus Amaral Marques Amendoeira
 
 
 
