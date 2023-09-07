@@ -6,7 +6,7 @@ Para mais informações sobre o projeto, a wiki consta com diversos tópicos e a
 
 
 
-##Responsáveis pelo projeto
+## Responsáveis pelo projeto
 Desenvolvedores:
 
 
