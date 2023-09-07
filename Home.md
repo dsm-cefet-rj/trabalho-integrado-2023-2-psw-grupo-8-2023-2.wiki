@@ -4,18 +4,20 @@ Este projeto, o E-Tênis, tem como objetivo ser uma plataforma de venda online d
 O E-Tênis foi desenvolvido por alunos do CEFET-RJ, na disciplina Programação de Software para Web.
 Para mais informações sobre o projeto, a wiki consta com diversos tópicos e arquivos a respeito de project management.
 
-## Desenvolvedores:
+
+
+##Responsáveis pelo projeto
+Desenvolvedores:
 
 
 
 
-## Gerência (Project Manager):
+Gerência (Project Manager):
 * Clara Ribeiro Barreto
 * João Pedro Diz da Silva
 * Jorge Luiz Ferreira Alves
 * Matheus Amaral Marques Amendoeira
 
 
-
-## Professor responsável:
+Professor responsável:
 Diogo Silveira Mendonça
