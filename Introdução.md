@@ -15,3 +15,10 @@
 | Frontend    | O frontend é a parte de um sistema de software com a qual os usuários interagem diretamente. É a parte visível do aplicativo, onde os elementos gráficos, botões e interfaces estão localizados. |
 | Backend     | O backend é a parte de um sistema de software que lida com a lógica de negócios, o processamento de dados e a interação com o banco de dados.                                                    |
 | Stakeholder | Um indivíduo, grupo ou organização que pode afetar, ser afetado ou perceber-se afetado por uma decisão, atividade ou resultado de um projeto, programa ou portfólio.                             |
+
+## Notações e Abreviações
+
+| Notação  | Forma completa                                                 |
+|----------|----------------------------------------------------------------|
+| CEFET-RJ | Centro Federal de Educação Tecnológica Celso Suckow da Fonseca |
+| PMBOK    | A Guide to the Project Management Body of Knowledge            |
