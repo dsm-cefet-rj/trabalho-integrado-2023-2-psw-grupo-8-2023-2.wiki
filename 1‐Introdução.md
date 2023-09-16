@@ -24,7 +24,7 @@
 | PMBOK    | A Guide to the Project Management Body of Knowledge            |
 
 
-##Estrutura analítica do projeto
+## Estrutura analítica do projeto
 
 ![image](https://github.com/dsm-cefet-rj/trabalho-integrado-2023-2-psw-grupo-8-2023-2/assets/62187659/f5a6d028-10ec-4eb8-b401-62d5ae7c8a9f)
 
