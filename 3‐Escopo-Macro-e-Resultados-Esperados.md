@@ -1,4 +1,4 @@
-## Escopo macro do projeto: 
+## Escopo macro do projeto
 * **4 meses de duração. Preço R$70,800**
 * Obter licença  
 * Desenvolver uma plataforma web intuitiva e responsiva que permita aos usuários explorarem, selecionar e adquirir tênis de forma fácil e rápida.  
@@ -6,7 +6,7 @@
 * Oferecer um ambiente seguro para os vendedores cadastrarem seus produtos, incluindo informações detalhadas sobre os itens, imagens e preços.   
 * Integrar um sistema de avaliação e feedback para compradores e vendedores, contribuindo para a confiabilidade da plataforma.  
 
-## Resultados do Projeto:
+## Resultados do Projeto
 
 * Plataforma online funcional para compra e venda de tênis. 
 * Sistema de avaliação de produtos e vendedores para estabelecer confiança. 
