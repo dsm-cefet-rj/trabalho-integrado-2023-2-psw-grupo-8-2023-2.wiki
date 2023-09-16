@@ -1,7 +1,7 @@
-## Objetivo do projeto:
+## Objetivo do projeto
 No dia a dia as pessoas desejam comprar itens, com rapidez e de forma mais benéfica o possível, observando a qualidade e preço, com isso faz-se necessário uma plataforma para esse objetivo. Dito isso, o E-tênis tem como objetivo facilitar todo o processo de busca por um item específico, análise de preços e qualidade, verificação se o vendedor é confiável, com toda essa facilitação exclui toda a preocupação do cliente em relação ao produto o qual só fica responsável apenas por selecionar qual o produto mais o agrada economizando muito tempo. 
 
-## Sumário executivo:
+## Sumário executivo
 O E-tênis é uma plataforma online inovadora que visa transformar a experiência de compra de tênis, oferecendo aos consumidores um ambiente conveniente e eficiente para encontrar, avaliar e adquirir produtos de alta qualidade. No cenário atual, as pessoas buscam agilidade, benefícios e economia de tempo em suas compras, priorizando tanto a qualidade quanto o preço. O E-tênis surge como resposta a essa demanda, simplificando todo o processo de compra e eliminando as preocupações dos clientes.  
 
 Nossa plataforma oferece uma ampla gama de tênis, permitindo que os compradores filtrem produtos com base em suas preferências, como marca, cor, tamanho e preço. Além disso, nossa abordagem inclui a análise detalhada de cada item, proporcionando informações claras sobre a qualidade e características de cada produto. Além disso, o E-tênis oferece a avaliação de vendedores, para garantir a confiabilidade e segurança das transações.  
