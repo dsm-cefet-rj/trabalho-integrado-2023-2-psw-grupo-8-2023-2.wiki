@@ -1,5 +1,37 @@
 # E-Tênis Termo de Abertura
 
+
+
+## Comentários gerais
+* Este documento se refere ao projeto "​E-Tênis​", que está sendo implementado pela organização "​CEFET-RJ​".  
+
+* A continuidade deste projeto implica a possível mudança deste documento, a fim de melhorar ou alterar a tomada de decisões em fases passadas. Assim, caso ocorra, o documento será reutilizado e alterado. 
+
+* Com a aprovação deste documento, o projeto se começa formalmente. 
+
+## Termos utilizados
+
+| Termo       | Definição                                                                                                                                                                                        |
+|-------------|--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| Frontend    | O frontend é a parte de um sistema de software com a qual os usuários interagem diretamente. É a parte visível do aplicativo, onde os elementos gráficos, botões e interfaces estão localizados. |
+| Backend     | O backend é a parte de um sistema de software que lida com a lógica de negócios, o processamento de dados e a interação com o banco de dados.                                                    |
+| Stakeholder | Um indivíduo, grupo ou organização que pode afetar, ser afetado ou perceber-se afetado por uma decisão, atividade ou resultado de um projeto, programa ou portfólio.                             |
+
+## Notações e Abreviações
+
+| Notação  | Forma completa                                                 |
+|----------|----------------------------------------------------------------|
+| CEFET-RJ | Centro Federal de Educação Tecnológica Celso Suckow da Fonseca |
+| PMBOK    | A Guide to the Project Management Body of Knowledge            |
+
+## Estrutura analítica do projeto
+
+![image](https://github.com/dsm-cefet-rj/trabalho-integrado-2023-2-psw-grupo-8-2023-2/assets/62187659/f5a6d028-10ec-4eb8-b401-62d5ae7c8a9f)
+
+
+## Objetivo do projeto
+No dia a dia as pessoas desejam comprar itens, com rapidez e de forma mais benéfica o possível, observando a qualidade e preço, com isso faz-se necessário uma plataforma para esse objetivo. Dito isso, o E-tênis tem como objetivo facilitar todo o processo de busca por um item específico, análise de preços e qualidade, verificação se o vendedor é confiável, com toda essa facilitação exclui toda a preocupação do cliente em relação ao produto o qual só fica responsável apenas por selecionar qual o produto mais o agrada economizando muito tempo. 
+
 ## Sumário executivo
 
 O E-tênis é uma plataforma online inovadora que visa transformar a experiência de compra de tênis, oferecendo aos consumidores um ambiente conveniente e eficiente para encontrar, avaliar e adquirir produtos de alta qualidade. No cenário atual, as pessoas buscam agilidade, benefícios e economia de tempo em suas compras, priorizando tanto a qualidade quanto o preço. O E-tênis surge como resposta a essa demanda, simplificando todo o processo de compra e eliminando as preocupações dos clientes. 
@@ -10,8 +42,6 @@ O coração do E-tênis é o processo de compra simples e direto. Os vendedores 
 
 Em resumo, o E-tênis visa revolucionar a forma como as pessoas compram tênis online, tornando o processo mais eficiente, transparente e confiável. Com uma abordagem centrada no cliente e uma plataforma de fácil utilização, estamos determinados a proporcionar a melhor experiência de compra possível, economizando tempo e garantindo a satisfação do cliente. 
 
-
- 
 
 ## Escopo do projeto (4 meses de duração. Preço R$70,800) 
 
@@ -104,7 +134,37 @@ Nesta seção, será comentado os riscos do projeto, que impactam a viabilidade 
 
 * Poder de negociação do cliente Fraco-Médio:    Raciocínio semelhante com os fornecedores, porém é ainda mais aliviado com a oferta e demanda da plataforma. 
 
-## Custos estimados: 
+## Custos estimados
 
 
 ![image](https://github.com/dsm-cefet-rj/trabalho-integrado-2023-2-psw-grupo-8-2023-2/assets/62187659/0543a67d-d293-4bf2-a12f-45605e47825a)
+
+## Cronogramas de Marcos
+
+![image](https://github.com/dsm-cefet-rj/trabalho-integrado-2023-2-psw-grupo-8-2023-2/assets/62187659/de04e2a3-b36b-4afe-9c3f-0dd837ecedce)
+
+## Recursos Disponíveis
+
+* Recursos humanos: equipe de desenvolvedores de software, equipe de designers e gerentes de projeto.
+* Recursos financeiros: orçamento para desenvolvimento, design, marketing e operações (ver business case para mais informações financeiras)
+* Recursos tecnológicos: hardware, infraestrutura de servidor para hospedar a plataforma online e software de desenvolvimento. 
+* Recursos de dados: dados de produtos (imagens e informações) e dados de usuários e transações. 
+
+## Principais Stakeholders
+![image](https://github.com/dsm-cefet-rj/trabalho-integrado-2023-2-psw-grupo-8-2023-2/assets/62187659/b7aa4847-a94c-4f22-9c91-3667ca7490e6)
+
+## Requerimentos para Aprovação 
+* O Frontend deve ser concluído até 28/10/2023. 
+* A plataforma deve ser concluída até 10/12/2023. 
+* A plataforma deve permitir a venda dos produtos (tênis). 
+* A plataforma deve permitir a compra dos produtos (tênis). 
+
+## Critérios de Encerramento
+* Todas as funcionalidades principais da plataforma constadas nos requisitos devem estar implementadas e em pleno funcionamento. 
+* Os testes de desempenho e usabilidade foram feitos com sucesso. 
+* As partes interessadas realizaram testes de aceitação e aprovaram a plataforma. 
+* Equipe de desenvolvedores insuficiente por desistência. 
+* Projeto não mais útil. 
+
+
+
