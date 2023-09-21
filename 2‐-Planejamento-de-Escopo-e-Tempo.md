@@ -4,6 +4,3 @@
 
 ![c3bfa0ed-857e-4cac-9309-19002172c63a](https://github.com/dsm-cefet-rj/trabalho-integrado-2023-2-psw-grupo-8-2023-2/assets/62187659/423f926e-abbb-4229-aa52-e382ea03ba86)
 
-
-
-![Cronograma](https://github.com/dsm-cefet-rj/trabalho-integrado-2023-2-psw-grupo-8-2023-2/assets/62187659/24fb0b28-e42f-4394-ae38-e9f9f837d43f)
