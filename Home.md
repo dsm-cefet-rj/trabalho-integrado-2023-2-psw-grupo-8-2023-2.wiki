@@ -15,7 +15,7 @@ Desenvolvedores:
 Gerência (Project Manager):
 * Clara Ribeiro Barreto
 * João Pedro Diz da Silva
-* Jorge Luiz Ferreira Alves
+* Jorge Luis Ferreira Alves
 * Matheus Amaral Marques Amendoeira
 
 
