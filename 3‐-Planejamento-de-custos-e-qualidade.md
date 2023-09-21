@@ -44,6 +44,15 @@ Total de custos das tarefas | - | - | R$ 14.578,00
 
 
 
+## Riscos do Projeto
+
+Riscos | Probabilidade (1-5) | Custo | VME
+-- | -- | -- | --
+Ruídos na comunicação | 2 | R$ 1.776,00 | R$ 710,40
+Execução do projeto durante apredizado causando danos | 2 | R$ 1.776,00 | R$ 710,40
+Concorrentes estabelecidos no mercado | 4 | R$ 4.810,00 | R$ 3.848,00
+Recursos insuficientes | 3 | R$ 2.664,00 | R$ 1.598,40
+Respostas negativas de usuários | 2 | R$ 1.776,00 | R$ 710,40
 
 
 
