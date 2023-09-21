@@ -1,4 +1,4 @@
-# E-Tênis Business Case 
+# E-Tênis Termo de Abertura
 
 ## Sumário executivo
 
