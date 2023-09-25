@@ -142,8 +142,8 @@ Nesta seção, será comentado os riscos do projeto, que impactam a viabilidade 
 
 ## Custos estimados
 
+![f227f22b-c669-4942-b189-099adbaef651](https://github.com/dsm-cefet-rj/trabalho-integrado-2023-2-psw-grupo-8-2023-2/assets/62187659/359d2a75-0539-45ab-9fb5-34ef7f3c9f34)
 
-![image](https://github.com/dsm-cefet-rj/trabalho-integrado-2023-2-psw-grupo-8-2023-2/assets/62187659/0543a67d-d293-4bf2-a12f-45605e47825a)
 
 ## Cronogramas de Marcos
 
