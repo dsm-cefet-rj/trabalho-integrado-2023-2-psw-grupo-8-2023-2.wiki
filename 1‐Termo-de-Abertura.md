@@ -79,15 +79,20 @@ Em resumo, o E-tênis visa revolucionar a forma como as pessoas compram tênis o
 
 ## Return on Investment (ROI) 
 
-* Custo do projeto: R$70,800 
+Custo do projeto: R$70,800 
 
-* Manutenção anual: R$20.000 
+Manutenção anual: R$20.000 
 
-* Marketing no lançamento: R$ 30.000 
+Marketing anual: R$ 30.000 (exceto no ano 4) 
 
-* Custo total: R$120.800 
+Marketing do ano 4: R$40.000 
 
-* Ticket médio: R$37,50 
+Custo total: R$120.800 
+
+Ticket médio: R$37,50 
+
+
+
 
 
 ***
@@ -95,15 +100,15 @@ Em resumo, o E-tênis visa revolucionar a forma como as pessoas compram tênis o
 
 * Ano 1 (com estimativa de 2000 vendas): -0,23% 
 
-* Ano 2 (com estimativa de 4000 vendas): 1,18% 
+* Ano 2 (com estimativa de 4000 vendas): 2,2%  
 
-* Ano 3 (com estimativa de 9000 vendas): 3,76% 
+* Ano 3 (com estimativa de 9000 vendas): 6,6% 
 
-* Ano 4 (com estimativa de 14000 vendas): 6,41% 
+* Ano 4 (com estimativa de 14000 vendas): 7,75% 
 
 ***
 
-* Tem uma média de retorno de 2,78% ao ano. 
+* Tem uma média de retorno de 3,9% ao ano.
 
  
 
