@@ -98,7 +98,13 @@ Conclusão e lançamento da plataforma: | Em dia | 21/11/2023 | 05/12/2023
 Integração Front-end e Back-end | Em dia | 21/11/2023 | 28/11/2023
 Entrega de documentos e considerações finais | Em dia | 28/11/2023 | 05/12/2023
 
-
+## Indicáveis Técnicos
+Indicador | Valor
+-- | --
+Entregáveis planejados | 85
+Entregáveis concluídos | 64
+SPI | 0,88
+CPI | 0,85
 ## Achievements
 * Navegação entre páginas funcionando corretamente.
 * Login e cadastro funcionando corretamente.
