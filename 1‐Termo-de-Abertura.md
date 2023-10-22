@@ -26,7 +26,8 @@
 
 ## Estrutura analítica do projeto
 
-![Cronograma](https://github.com/dsm-cefet-rj/trabalho-integrado-2023-2-psw-grupo-8-2023-2/assets/62187659/9fe6d706-9efa-40ae-826d-db7f07c31d6a)
+![diagrama](https://github.com/dsm-cefet-rj/trabalho-integrado-2023-2-psw-grupo-8-2023-2/assets/62187659/be02003a-d9ca-47b9-b5c7-daa4b0389a7a)
+
 
 
 
