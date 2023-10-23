@@ -5,7 +5,7 @@
 * Fim do projeto: 05-12-2023
 ----
 * Data do Status: 23-10-2023
-* Estado do Projeto: Atrasado
+* Estado do Projeto: Em dia
 * Dias para o término:44
 * Project Trend: Concluído
 
