@@ -70,6 +70,8 @@ O processo de qualidade principal será dividido entre revisão e testes, nos qu
 * Em caso de erros e bugs, o problema será imediatamente reportado a equipe de desenvolvedores através do Microsoft Teams 
 
 
+![image](https://github.com/dsm-cefet-rj/trabalho-integrado-2023-2-psw-grupo-8-2023-2/assets/62187659/786de6ac-3508-4e58-af76-ccba4efe9bb0)
+
 
 
 
