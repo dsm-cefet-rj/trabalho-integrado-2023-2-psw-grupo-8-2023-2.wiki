@@ -54,8 +54,20 @@ Concorrentes estabelecidos no mercado | 4 | R$ 4.810,00 | R$ 3.848,00
 Recursos insuficientes | 3 | R$ 2.664,00 | R$ 1.598,40
 Respostas negativas de usuários | 2 | R$ 1.776,00 | R$ 710,40
 
+## Plano de Qualidade
+O objetivo do Plano de Qualidade é garantir a conformidade do produto aos requisitos definidos no planejamento e seu pleno funcionamento para a entrega do produto final. 
 
+O processo de qualidade principal será dividido entre revisão e testes, nos quais: 
 
+* O procedimento de revisão de código será feito semanalmente pela equipe de desenvolvedores 
+
+* O procedimento de testes da funcionalidade principal (compra) da plataforma será realizado semanalmente pela equipe de gestores 
+
+* Será dividido entre os membros da equipe de gestão o resto das telas e funcionalidades, como a tela inicial e tela de perfil 
+
+* Caso um gestor designado a uma tela/funcionalidade não seja capaz de realizar o teste naquela semana, essa tarefa será redesignada para outro gestor 
+
+* Em caso de erros e bugs, o problema será imediatamente reportado a equipe de desenvolvedores através do Microsoft Teams 
 
 
 
