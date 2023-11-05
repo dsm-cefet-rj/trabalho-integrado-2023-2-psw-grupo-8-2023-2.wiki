@@ -1,32 +1,22 @@
 ## Custos
 Tarefa | Tempo (Dias) | Colaboradores | Custo
 -- | -- | -- | --
-Gerenciamento do Projeto | 20 | 4 | R$ -
-Termo de abertura do projeto | 2 | 2 | R$ -
-Planejamento | 7 | 3 | R$ -
-Requisitos | 9 | 3 | R$ -
-Prototipagem | 5 | 2 | R$ 740,00
-Planejamento de custos e qualidade | 5 | 1 | R$ -
-Plano de comunicações e riscos | 3 | 1 | R$ -
-Front-end | 13 | 4 | R$ 3.848,00
-Aparência do software em HTML | 3 | 2 | R$ 444,00
-Estilização com CSS | 3 | 1 | R$ 222,00
-Implementação do React | 6 | 2 | R$ 888,00
-Adição de eventos com JavaScript | 3 | 3 | R$ 666,00
-Back-end | 13 | 5 | R$ 4.810,00
-Estrutuação de rotas | 6 | 1 | R$ 444,00
-Implementação do banco de dados | 7 | 2 | R$ 1.036,00
-Confirmação de Funcionamento | 4 | 1 | R$ 296,00
-Testagem do app para as lojas | 2 | 1 | R$ 148,00
-Testagem do app para os consumidores | 2 | 1 | R$ 148,00
-Integração e Teste | 3 | 1 | R$ 222,00
-Integração Front-end/Back-end | 1 | 2 | R$ 148,00
-Validação | 1 | 1 | R$ 74,00
-Finalização do Projeto | 3 | 1 | R$ 222,00
-Considerações finais | 1 | 1 | R$ 74,00
-Entrega dos documentos | 1 | 1 | R$ 74,00
-Entraga dos produtos | 1 | 1 | R$ 74,00
-Total de custos das tarefas | - | - | R$ 14.578,00
+Gerenciamento do projeto | 60 | 4 | R$ 2.220,00
+Prototipagem | 7 | 7 | R$ 740,00
+Front-end | 30 | 5 | 3.330,00
+:arrow_right:Prototipagem em HTML | 7 | 2 | R$ 444,00
+:arrow_right:React | 5 | 2 | R$ 888,00
+:arrow_right:Gerenciamento de Estado | 6 | 2 | R$ 666,00
+:arrow_right:Gerenciamento de Evento | 6 | 2 | R$ 666,00
+:arrow_right:Componetização de páginas | 6 | 2 | R$ 666,00
+Back-end | 30 | 5 | 3.552,00
+:arrow_right:Criação de Rotas | 15 | 3 | R$ 444,00
+:arrow_right:Modelagem de Banco de Dados | 10 | 3 | R$ 1.036,00
+:arrow_right:Criação de Collections | 7 | 2 | R$ 1.036,00
+:arrow_right:Criação de serviços e operações no MongoDB | 7 | 2 | R$ 1.036,00
+Testes | 1 | 2 | R$ 296,00
+Conclusão e lançamento da plataforma | 2 | 4 | R$ 444,00
+Total de custos das tarefas: | - | - | R$ 10.582,00
 
 ## Ferramentas
 
