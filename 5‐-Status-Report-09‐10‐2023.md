@@ -19,8 +19,8 @@ Gerenciamento do projeto: | Em dia| 21/08/2023 | 30/11/2023
 :arrow_right:Planejamento de custos e qualidade | :white_check_mark: | 04/09/2023 | 11/09/2023
 :arrow_right:Planejamento de comunicação e riscos | :white_check_mark: | 11/09/2023 | 18/09/2023
 :arrow_right:Monitoramento e controle | Em dia | 18/09/2023 | 30/11/2023
-Prototipagem: | Concluído | 21/08/2023 | 25/08/2023
-Business Case | Concluído | 21/08/2023 | 23/08/2023
+Prototipagem: | :white_check_mark: | 21/08/2023 | 25/08/2023
+Business Case | :white_check_mark: | 21/08/2023 | 23/08/2023
 Processo de negócio principal | Concluído | 21/08/2023 | 23/08/2023
 Brainstorming e discussões | Concluído | 21/08/2023 | 23/08/2023
 Definição dos casos de uso | Concluído | 23/08/2023 | 25/08/2023
