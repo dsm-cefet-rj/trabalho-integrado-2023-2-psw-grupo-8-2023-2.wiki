@@ -10,14 +10,15 @@
 * Project Trend: Concluído
 
 ## Cronograma:
+
 Milestones | Status | Baseline | Forecast
 -- | -- | -- | --
-Gerenciamento do projeto | Concluído | 21/08/2023 | 30/11/2023
-Termo de abertura do projeto: | Concluído | 21/08/2023 | 28/08/2023
-Planejamento de escopo e tempo | Concluído | 28/08/2023 | 04/09/2023
-Planejamento de custos e qualidade | Concluído | 04/09/2023 | 11/09/2023
-Planejamento de comunicação e riscos | Concluído | 11/09/2023 | 18/09/2023
-Monitoramento e controle | Em dia | 18/09/2023 | 30/11/2023
+Gerenciamento do projeto: | Em dia| 21/08/2023 | 30/11/2023
+:arrow_right:Termo de abertura do projeto | :white_check_mark: | 21/08/2023 | 28/08/2023
+:arrow_right:Planejamento de escopo e tempo | :white_check_mark: | 28/08/2023 | 04/09/2023
+:arrow_right:Planejamento de custos e qualidade | :white_check_mark: | 04/09/2023 | 11/09/2023
+:arrow_right:Planejamento de comunicação e riscos | :white_check_mark: | 11/09/2023 | 18/09/2023
+:arrow_right:Monitoramento e controle | Em dia | 18/09/2023 | 30/11/2023
 Prototipagem: | Concluído | 21/08/2023 | 25/08/2023
 Business Case | Concluído | 21/08/2023 | 23/08/2023
 Processo de negócio principal | Concluído | 21/08/2023 | 23/08/2023
@@ -88,16 +89,19 @@ Criação de Collections:: | Em risco | 31/10/2023 | 07/11/2023
 Cliente | Em risco | 31/10/2023 | 07/11/2023
 Vendedor | Em risco | 31/10/2023 | 07/11/2023
 Compra | Em risco | 31/10/2023 | 07/11/2023
-Criação de serviços e operações no MongoDB:: | Em dia | 07/11/2023 | 14/11/2023
-Serviços de cliente | Em dia | 07/11/2023 | 14/11/2023
-Serviços de vendedor | Em dia | 07/11/2023 | 14/11/2023
-Serviços de compra | Em dia | 07/11/2023 | 14/11/2023
-Testes: | Em dia | 21/11/2023 | 21/11/2023
-Testes da plataforma e validação | Em dia | 21/11/2023 | 21/11/2023
-Conclusão e lançamento da plataforma: | Em dia | 21/11/2023 | 05/12/2023
-Integração Front-end e Back-end | Em dia | 21/11/2023 | 28/11/2023
-Entrega de documentos e considerações finais | Em dia | 28/11/2023 | 05/12/2023
+Criação de serviços e operações no MongoDB:: | Planejado | 07/11/2023 | 14/11/2023
+Serviços de cliente | Planejado | 07/11/2023 | 14/11/2023
+Serviços de vendedor | Planejado | 07/11/2023 | 14/11/2023
+Serviços de compra | Planejado | 07/11/2023 | 14/11/2023
+Testes: | Planejado | 21/11/2023 | 21/11/2023
+Testes da plataforma e validação | Planejado | 21/11/2023 | 21/11/2023
+Conclusão e lançamento da plataforma: | Planejado | 21/11/2023 | 05/12/2023
+Integração Front-end e Back-end | Planejado | 21/11/2023 | 28/11/2023
+Entrega de documentos e considerações finais | Planejado | 28/11/2023 | 05/12/2023
 
+</body></html></div><!--EndFragment-->
+</body>
+</html>
 ## Indicáveis Técnicos
 Indicador | Valor
 -- | --
