@@ -7,7 +7,7 @@
 * Data do Status: 09-10-2023
 * Estado do Projeto: Atrasado
 * Dias para o término: 58
-* Project Trend: Concluído
+* Project Trend: Em risco
 
 ## Cronograma:
 
