@@ -43,27 +43,27 @@ Front-end: | Concluído | 25/08/2023 | 26/09/2023 | 3.330,00 |   |
 :arrow_right::arrow_right:Tela de finalização de compra | Concluído | 25/08/2023 | 05/09/2023 | R$ 88,80 | R$ 88,80 | R$ 61,60
 :arrow_right:React: | Concluído | 05/09/2023 | 12/09/2023 | R$ 888,00 | R$ 888,00 | R$ 617,10
 :arrow_right::arrow_right:Criação de Rotas | Concluído | 05/09/2023 | 12/09/2023 | R$ 80,72 | R$ 80,72 | R$ 56,51
-Rota de cadastro | Concluído | 05/09/2023 | 12/09/2023 | R$ 80,72 | R$ 80,72 | R$ 56,51
-Rota de login | Concluído | 05/09/2023 | 12/09/2023 | R$ 80,72 | R$ 80,72 | R$ 56,51
-Rota de perfil | Concluído | 05/09/2023 | 12/09/2023 | R$ 80,72 | R$ 80,72 | R$ 56,51
-Rota de busca | Concluído | 05/09/2023 | 12/09/2023 | R$ 80,72 | R$ 80,72 | R$ 56,51
-Rota de vendedores | Concluído | 05/09/2023 | 12/09/2023 | R$ 80,72 | R$ 80,72 | R$ 56,51
-Rota de produto | Concluído | 05/09/2023 | 12/09/2023 | R$ 80,72 | R$ 80,72 | R$ 56,51
-Rota de compra | Concluído | 05/09/2023 | 12/09/2023 | R$ 80,72 | R$ 80,72 | R$ 56,51
-Rota de compras antigas | Concluído | 05/09/2023 | 12/09/2023 | R$ 80,72 | R$ 80,72 | R$ 56,51
-Rota de avaliações de compra | Concluído | 05/09/2023 | 12/09/2023 | R$ 80,72 | R$ 80,72 | R$ 56,51
-Rota da página inicial | Concluído | 05/09/2023 | 12/09/2023 | R$ 80,72 | R$ 80,72 | R$ 56,51
-Gerenciamento de Estado:: | Concluído | 12/09/2023 | 15/09/2023 | R$ 666,00 | R$ 666,00 | R$ 466,20
-Estado de cadastro | Concluído | 12/09/2023 | 15/09/2023 | R$ 66,60 | R$ 66,60 | R$ 46,62
-Estado de login | Concluído | 12/09/2023 | 15/09/2023 | R$ 66,60 | R$ 66,60 | R$ 46,62
-Estado de perfil | Concluído | 12/09/2023 | 15/09/2023 | R$ 66,60 | R$ 66,60 | R$ 46,62
-Estado de busca | Concluído | 12/09/2023 | 15/09/2023 | R$ 66,60 | R$ 66,60 | R$ 46,62
-Estado de vendedores | Concluído | 12/09/2023 | 15/09/2023 | R$ 66,60 | R$ 66,60 | R$ 46,62
-Estado de produto | Concluído | 12/09/2023 | 15/09/2023 | R$ 66,60 | R$ 66,60 | R$ 46,62
-Estado de compra | Concluído | 12/09/2023 | 15/09/2023 | R$ 66,60 | R$ 66,60 | R$ 46,62
-Estado de compras antigas | Concluído | 12/09/2023 | 15/09/2023 | R$ 66,60 | R$ 66,60 | R$ 46,62
-Estado de avaliações de compra | Concluído | 12/09/2023 | 15/09/2023 | R$ 66,60 | R$ 66,60 | R$ 46,62
-Estado da página inicial | Concluído | 12/09/2023 | 15/09/2023 | R$ 66,60 | R$ 66,60 | R$ 46,62
+:arrow_right::arrow_right:Rota de cadastro | Concluído | 05/09/2023 | 12/09/2023 | R$ 80,72 | R$ 80,72 | R$ 56,51
+:arrow_right::arrow_right:Rota de login | Concluído | 05/09/2023 | 12/09/2023 | R$ 80,72 | R$ 80,72 | R$ 56,51
+:arrow_right::arrow_right:Rota de perfil | Concluído | 05/09/2023 | 12/09/2023 | R$ 80,72 | R$ 80,72 | R$ 56,51
+:arrow_right::arrow_right:Rota de busca | Concluído | 05/09/2023 | 12/09/2023 | R$ 80,72 | R$ 80,72 | R$ 56,51
+:arrow_right::arrow_right:Rota de vendedores | Concluído | 05/09/2023 | 12/09/2023 | R$ 80,72 | R$ 80,72 | R$ 56,51
+:arrow_right::arrow_right:Rota de produto | Concluído | 05/09/2023 | 12/09/2023 | R$ 80,72 | R$ 80,72 | R$ 56,51
+:arrow_right::arrow_right:Rota de compra | Concluído | 05/09/2023 | 12/09/2023 | R$ 80,72 | R$ 80,72 | R$ 56,51
+:arrow_right::arrow_right:Rota de compras antigas | Concluído | 05/09/2023 | 12/09/2023 | R$ 80,72 | R$ 80,72 | R$ 56,51
+:arrow_right::arrow_right:Rota de avaliações de compra | Concluído | 05/09/2023 | 12/09/2023 | R$ 80,72 | R$ 80,72 | R$ 56,51
+:arrow_right:Rota da página inicial | Concluído | 05/09/2023 | 12/09/2023 | R$ 80,72 | R$ 80,72 | R$ 56,51
+:arrow_right:Gerenciamento de Estado:: | Concluído | 12/09/2023 | 15/09/2023 | R$ 666,00 | R$ 666,00 | R$ 466,20
+:arrow_right::arrow_right:Estado de cadastro | Concluído | 12/09/2023 | 15/09/2023 | R$ 66,60 | R$ 66,60 | R$ 46,62
+:arrow_right::arrow_right:Estado de login | Concluído | 12/09/2023 | 15/09/2023 | R$ 66,60 | R$ 66,60 | R$ 46,62
+:arrow_right::arrow_right:Estado de perfil | Concluído | 12/09/2023 | 15/09/2023 | R$ 66,60 | R$ 66,60 | R$ 46,62
+:arrow_right::arrow_right:Estado de busca | Concluído | 12/09/2023 | 15/09/2023 | R$ 66,60 | R$ 66,60 | R$ 46,62
+:arrow_right::arrow_right:Estado de vendedores | Concluído | 12/09/2023 | 15/09/2023 | R$ 66,60 | R$ 66,60 | R$ 46,62
+:arrow_right::arrow_right:Estado de produto | Concluído | 12/09/2023 | 15/09/2023 | R$ 66,60 | R$ 66,60 | R$ 46,62
+:arrow_right::arrow_right:Estado de compra | Concluído | 12/09/2023 | 15/09/2023 | R$ 66,60 | R$ 66,60 | R$ 46,62
+:arrow_right::arrow_right:Estado de compras antigas | Concluído | 12/09/2023 | 15/09/2023 | R$ 66,60 | R$ 66,60 | R$ 46,62
+:arrow_right::arrow_right:Estado de avaliações de compra | Concluído | 12/09/2023 | 15/09/2023 | R$ 66,60 | R$ 66,60 | R$ 46,62
+:arrow_right::arrow_right:Estado da página inicial | Concluído | 12/09/2023 | 15/09/2023 | R$ 66,60 | R$ 66,60 | R$ 46,62
 Gerenciamento de Evento:: | Concluído | 15/09/2023 | 21/09/2023 | R$ 666,00 | R$ 666,00 | R$ 466,20
 Evento de castro de usuário | Concluído | 15/09/2023 | 21/09/2023 | R$ 66,60 | R$ 66,60 | R$ 46,62
 Evento de login | Concluído | 15/09/2023 | 21/09/2023 | R$ 66,60 | R$ 66,60 | R$ 46,62
