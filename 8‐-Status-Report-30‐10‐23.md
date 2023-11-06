@@ -148,9 +148,9 @@ Clara Barreto (GPTI) |   |   |   |   | C D
 Jorge Luis Alves (GPTI) |   |   |   | C D |  
 Matheus Amendoeira (GPTI) |   |   |   |   | C D
 João Pedro Diz (GPTI) |   | C |   | D |  
-Danilo Freire (PSW) |   |   |   | C D |  
+Danilo Freire (PSW) |   |   |   |   | C D  
 Pedro de Souza (PSW) |   |   |   | C D |  
-Matheus dos Santos (PSW) |   |   |   | C D |  
+Matheus dos Santos (PSW) |   |   |   |   | C D  
 
 
 ## Key Decisions and Change Requests
