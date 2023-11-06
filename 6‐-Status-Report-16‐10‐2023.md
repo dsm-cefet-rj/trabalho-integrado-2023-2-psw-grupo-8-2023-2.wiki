@@ -22,27 +22,27 @@ As setas indicam quais itens estão contidos em outros, ou seja, a hierarquia do
 Milestones | Status | Baseline | Forecast | VP | VA | CR
 -- | -- | -- | -- | -- | -- | --
 Gerenciamento do projeto: | Concluído | 21/08/2023 | 30/11/2023 | R$ 2.220,00 |   |  
-Termo de abertura do projeto | Concluído | 21/08/2023 | 28/08/2023 | R$ 444,00 | R$ 444,00 | R$ 310,80
-Planejamento de escopo e tempo | Concluído | 28/08/2023 | 04/09/2023 | R$ 444,00 | R$ 444,00 | R$ 310,80
-Planejamento de custos e qualidade | Concluído | 04/09/2023 | 11/09/2023 | R$ 444,00 | R$ 444,00 | R$ 310,80
-Planejamento de comunicação e riscos | Concluído | 11/09/2023 | 18/09/2023 | R$ 444,00 | R$ 444,00 | R$ 310,80
-Monitoramento e controle:: | Em dia | 18/09/2023 | 30/11/2023 | R$ 444,00 |   |  
+:arrow_right:Termo de abertura do projeto | Concluído | 21/08/2023 | 28/08/2023 | R$ 444,00 | R$ 444,00 | R$ 310,80
+:arrow_right:Planejamento de escopo e tempo | Concluído | 28/08/2023 | 04/09/2023 | R$ 444,00 | R$ 444,00 | R$ 310,80
+:arrow_right:Planejamento de custos e qualidade | Concluído | 04/09/2023 | 11/09/2023 | R$ 444,00 | R$ 444,00 | R$ 310,80
+:arrow_right:Planejamento de comunicação e riscos | Concluído | 11/09/2023 | 18/09/2023 | R$ 444,00 | R$ 444,00 | R$ 310,80
+:arrow_right:Monitoramento e controle:: | Em dia | 18/09/2023 | 30/11/2023 | R$ 444,00 |   |  
 Prototipagem: | Concluído | 21/08/2023 | 25/08/2023 | R$ 740,00 | R$ 740,00 | R$ 516,00
-Business Case | Concluído | 21/08/2023 | 23/08/2023 | R$ 123,00 | R$ 123,00 | R$ 86,00
-Processo de negócio principal | Concluído | 21/08/2023 | 23/08/2023 | R$ 123,00 | R$ 123,00 | R$ 86,00
-Brainstorming e discussões | Concluído | 21/08/2023 | 23/08/2023 | R$ 123,00 | R$ 123,00 | R$ 86,00
-Definição dos casos de uso | Concluído | 23/08/2023 | 25/08/2023 | R$ 123,00 | R$ 123,00 | R$ 86,00
-Matrix perfil x funcionalidade | Concluído | 23/08/2023 | 25/08/2023 | R$ 123,00 | R$ 123,00 | R$ 86,00
-Construção de matriz CRUD | Concluído | 23/08/2023 | 25/08/2023 | R$ 123,00 | R$ 123,00 | R$ 86,00
+:arrow_right:Business Case | Concluído | 21/08/2023 | 23/08/2023 | R$ 123,00 | R$ 123,00 | R$ 86,00
+:arrow_right:Processo de negócio principal | Concluído | 21/08/2023 | 23/08/2023 | R$ 123,00 | R$ 123,00 | R$ 86,00
+:arrow_right:Brainstorming e discussões | Concluído | 21/08/2023 | 23/08/2023 | R$ 123,00 | R$ 123,00 | R$ 86,00
+:arrow_right:Definição dos casos de uso | Concluído | 23/08/2023 | 25/08/2023 | R$ 123,00 | R$ 123,00 | R$ 86,00
+:arrow_right:Matrix perfil x funcionalidade | Concluído | 23/08/2023 | 25/08/2023 | R$ 123,00 | R$ 123,00 | R$ 86,00
+:arrow_right:Construção de matriz CRUD | Concluído | 23/08/2023 | 25/08/2023 | R$ 123,00 | R$ 123,00 | R$ 86,00
 Front-end: | Concluído | 25/08/2023 | 26/09/2023 | 3.330,00 |   |  
-Prototipagem em HTML:: | Concluído | 25/08/2023 | 05/09/2023 | R$ 444,00 | R$ 444,00 | R$ 308,00
-Tela inicial | Concluído | 25/08/2023 | 05/09/2023 | R$ 88,80 | R$ 88,80 | R$ 61,60
-Tela de seleção de produto | Concluído | 25/08/2023 | 05/09/2023 | R$ 88,80 | R$ 88,80 | R$ 61,60
-Tela de filtragem de produto | Concluído | 25/08/2023 | 05/09/2023 | R$ 88,80 | R$ 88,80 | R$ 61,60
-Tela de inserção de produto | Concluído | 25/08/2023 | 05/09/2023 | R$ 88,80 | R$ 88,80 | R$ 61,60
-Tela de finalização de compra | Concluído | 25/08/2023 | 05/09/2023 | R$ 88,80 | R$ 88,80 | R$ 61,60
-React:: | Concluído | 05/09/2023 | 12/09/2023 | R$ 888,00 | R$ 888,00 | R$ 617,10
-Criação de Rotas | Concluído | 05/09/2023 | 12/09/2023 | R$ 80,72 | R$ 80,72 | R$ 56,51
+:arrow_right:Prototipagem em HTML:: | Concluído | 25/08/2023 | 05/09/2023 | R$ 444,00 | R$ 444,00 | R$ 308,00
+:arrow_right::arrow_right:Tela inicial | Concluído | 25/08/2023 | 05/09/2023 | R$ 88,80 | R$ 88,80 | R$ 61,60
+:arrow_right::arrow_right:Tela de seleção de produto | Concluído | 25/08/2023 | 05/09/2023 | R$ 88,80 | R$ 88,80 | R$ 61,60
+:arrow_right::arrow_right:Tela de filtragem de produto | Concluído | 25/08/2023 | 05/09/2023 | R$ 88,80 | R$ 88,80 | R$ 61,60
+:arrow_right::arrow_right:Tela de inserção de produto | Concluído | 25/08/2023 | 05/09/2023 | R$ 88,80 | R$ 88,80 | R$ 61,60
+:arrow_right::arrow_right:Tela de finalização de compra | Concluído | 25/08/2023 | 05/09/2023 | R$ 88,80 | R$ 88,80 | R$ 61,60
+:arrow_right:React: | Concluído | 05/09/2023 | 12/09/2023 | R$ 888,00 | R$ 888,00 | R$ 617,10
+:arrow_right::arrow_right:Criação de Rotas | Concluído | 05/09/2023 | 12/09/2023 | R$ 80,72 | R$ 80,72 | R$ 56,51
 Rota de cadastro | Concluído | 05/09/2023 | 12/09/2023 | R$ 80,72 | R$ 80,72 | R$ 56,51
 Rota de login | Concluído | 05/09/2023 | 12/09/2023 | R$ 80,72 | R$ 80,72 | R$ 56,51
 Rota de perfil | Concluído | 05/09/2023 | 12/09/2023 | R$ 80,72 | R$ 80,72 | R$ 56,51
