@@ -163,6 +163,18 @@ Matheus dos Santos (PSW) |   |   |   |   | C D  
 ## Key Decisions and Change Requests
 * Atualmente nenhuma mudança a ser solicitada.
 
+# Report de Qualidade
+
+
+N | Problema | Status | Aberto Em | Resolvido em
+-- | -- | -- | -- | --
+1 | O site deve ser responsivel para qualquer dispositivo | Pendente | 23/10/2023 | XXX
+2 | A vericação dos inputs está incorreta | Pendente | 23/10/2023 | XXX
+3 | Escrita no campo telefone se encontra errada | Pendente | 23/10/2023 | XXX
+4 | É possivel a adição de   qualquer tipo de dado nos campos de adição de produto | Pendente | 23/10/2023 | XXX
+
+
+
 ## Next Steps
 * Corrigir erros de usabilidade.
 * Iniciar Collections
