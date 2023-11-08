@@ -17,6 +17,7 @@
 * :no_entry: -> Itens em Atraso
 * :warning: -> Itens em Risco
 * :construction: -> Itens planjeados
+* :white_square_button:-> Itens em dia
 
 A tabulação indica quais itens estão contidos em outros, ou seja, a hierarquia do projeto
 Milestones | Status | Baseline | Forecast | VP | VA | CR
