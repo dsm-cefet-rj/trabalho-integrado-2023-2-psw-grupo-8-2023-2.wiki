@@ -21,7 +21,7 @@
 A tabulação indica quais itens estão contidos em outros, ou seja, a hierarquia do projeto
 Milestones | Status | Baseline | Forecast | VP | VA | CR
 -- | -- | -- | -- | -- | -- | --
-1.Gerenciamento do projeto: | :white_check_mark: | 21/08/2023 | 30/11/2023 | R$ 2.220,00 |   |  
+1.Gerenciamento do projeto: | :white_square_button: | 21/08/2023 | 30/11/2023 | R$ 2.220,00 |   |  
 &nbsp;1.1  Termo de abertura do projeto | :white_check_mark: | 21/08/2023 | 28/08/2023 | R$ 444,00 | R$ 444,00 | R$ 310,80
 &nbsp;1.2  Planejamento de escopo e tempo | :white_check_mark: | 28/08/2023 | 04/09/2023 | R$ 444,00 | R$ 444,00 | R$ 310,80
 &nbsp;1.3  Planejamento de custos e qualidade | :white_check_mark: | 04/09/2023 | 11/09/2023 | R$ 444,00 | R$ 444,00 | R$ 310,80
