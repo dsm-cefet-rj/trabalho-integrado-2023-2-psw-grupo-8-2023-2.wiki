@@ -19,7 +19,6 @@
 * :construction: -> Itens planjeados
 * :white_square_button:-> Itens em dia
 
-As setas indicam quais itens estão contidos em outros, ou seja, a hierarquia do projeto
 A tabulação indica quais itens estão contidos em outros, ou seja, a hierarquia do projeto
 Milestones | Status | Baseline | Forecast | VP | VA | CR
 -- | -- | -- | -- | -- | -- | --
