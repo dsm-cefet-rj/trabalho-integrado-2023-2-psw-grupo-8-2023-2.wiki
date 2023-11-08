@@ -16,10 +16,11 @@
 * :white_check_mark: -> Itens Concluídos
 * :no_entry: -> Itens em Atraso
 * :warning: -> Itens em Risco
-* :construction: -> Itens planjeados
+* :date: -> Itens planjeados
 * :white_square_button:-> Itens em dia
 
 A tabulação indica quais itens estão contidos em outros, ou seja, a hierarquia do projeto
+
 Milestones | Status | Baseline | Forecast | VP | VA | CR
 -- | -- | -- | -- | -- | -- | --
 1.Gerenciamento do projeto: | :white_square_button: | 21/08/2023 | 30/11/2023 | R$ 2.220,00 |   |  
