@@ -16,7 +16,7 @@
 * :white_check_mark: -> Itens Concluídos
 * :no_entry: -> Itens em Atraso
 * :warning: -> Itens em Risco
-* :construction: -> Itens planjeados
+* :date: -> Itens planjeados
 * :white_square_button:-> Itens em dia
 
 A tabulação indica quais itens estão contidos em outros, ou seja, a hierarquia do projeto
