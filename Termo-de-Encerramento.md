@@ -1,4 +1,13 @@
-Este documento marca o encerramento da gerência do projeto "E-Tênis". Ele é divido em várias partes, cada uma comentando sobre o trabalho de gerência feito em algum aspecto.
+O Relatório de Conclusão de Projeto é o documento final do projeto, marcando assim o seu término. É indicado para ser usado pela gerência, pelo comitê dirigente e os patrocinadores, a fim de entender as etapas do projeto e seu fim, determinando assim o êxito ou não do mesmo. Este documento também é crucial para abordagens futuras, a fim de evitar possíveis erros de serem repetidos, repensar abordagens e assim criar novas estratégias para execução de projetos, tanto outros projetos no presente quanto projetos futuros.
+
+Objetivos deste documento:
+* Evidenciar o desempenho do orçamento do projeto
+* Evidenciar o desempenho de qualidade do software "E-Tênis"
+* Evidenciar a qualidade da comunicação durante todo o projeto
+* Evidenciar os riscos que ocorreram ou foram previstos para o projeto, e como foram lidados
+* Evidenciar as lições que o projeto forneceu, tanto as aprendidas quanto as não aprendidas
+* Evidenciar a satisfação do cliente com o software final, avaliando cada aspecto do projeto
+
 
 ## Desempenho do Orçamento:
 
