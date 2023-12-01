@@ -114,7 +114,7 @@ Indicador | Valor
 Entregáveis planejados | 85
 Entregáveis concluídos | 64
 SPI | 0,58
-CPI | 1,43
+CPI | 1,02
 
 ## Achievements
 * Navegação entre páginas funcionando corretamente.
