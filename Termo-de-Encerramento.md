@@ -48,6 +48,17 @@ Entrega de Tarefas | PSW/GPTI | PSW/GPTI | Quando necessário | SIM | Foi seguid
 Comunicação de Emergência | PSW/GPTI | PSW/GPTI | Quando necessário | SIM | Não foi necessário.
 Comunicação Geral | N/A | N/A | N/A | N/A | O plano de comunicação, no geral, atendeu às expectativas e seguido de acordo, mesmo com dificuldades no início que foram rapidamente mitigadas.
 
+### Exemplos de Comunicação:
+![image](https://github.com/dsm-cefet-rj/trabalho-integrado-2023-2-psw-grupo-8-2023-2/assets/62187659/977bd357-5213-4a80-b2ce-26b96d23b674)
+
+![image](https://github.com/dsm-cefet-rj/trabalho-integrado-2023-2-psw-grupo-8-2023-2/assets/62187659/e035d009-853e-4171-b607-0a82a53b48d3)
+
+Comunicação feita para validar as horas gastas no projeto de PSW, a fim de calcular o custo real.
+
+https://drive.google.com/file/d/1oHJ8ixaAK1jUXvZFjYPBtGM1W7FUh7_J/view?usp=sharing
+
+Link para o termo assinado pelos membros de PSW. 
+
 
 ## Desempenho de Riscos:
 
