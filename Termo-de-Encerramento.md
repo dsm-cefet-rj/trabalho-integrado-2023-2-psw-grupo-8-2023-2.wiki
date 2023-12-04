@@ -24,14 +24,6 @@ PLANO DE QUALIDADE | SEGUIDO PELA EMPRESA
 Revisões semanais do código | SIM
 Testes semanais do software | SIM
 
-### Revisão do Produto
-Transferência de Produto do Projeto: Consertar quaisquer bugs ainda presentes e funcionalidades ainda não completamente funcionais.
-
-Resumo das Recomendações de Ações Subsequentes:
-* Adquirir domínio e servidor de hospedagem
-* Fazer testes com usuários
-* Construir funcionalidade de suporte técnico, em caso de dúvidas ou problemas de usabilidade
-* Realizar manutenções de acordo com feedback de testes com usuários
 
 ## Métricas de Sucesso
 
@@ -122,6 +114,15 @@ Qualidade | Atendeu às expectativas
 Comunicação | Frequência foi boa; Tipo de   comunicação foi bom
 Geral | No geral, levemente abaixo das   expectativas
 
+
+### Revisão do Produto
+Transferência de Produto do Projeto: Consertar quaisquer bugs ainda presentes e funcionalidades ainda não completamente funcionais.
+
+Resumo das Recomendações de Ações Subsequentes:
+* Adquirir domínio e servidor de hospedagem
+* Fazer testes com usuários
+* Construir funcionalidade de suporte técnico, em caso de dúvidas ou problemas de usabilidade
+* Realizar manutenções de acordo com feedback de testes com usuários
 
 ## Apêndice
 
